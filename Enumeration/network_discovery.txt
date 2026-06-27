@@ -1,0 +1,13 @@
+# Nmap 7.99 scan initiated Thu Jun 25 17:46:51 2026 as: /usr/lib/nmap/nmap -sn -oN Enumeration/network_discovery.txt 192.168.56.0/24
+Nmap scan report for 192.168.56.1
+Host is up (0.00090s latency).
+MAC Address: 0A:00:27:00:00:0D (Unknown)
+Nmap scan report for 192.168.56.20
+Host is up (0.0011s latency).
+MAC Address: 08:00:27:C3:F4:81 (Oracle VirtualBox virtual NIC)
+Nmap scan report for 192.168.56.100
+Host is up (0.00041s latency).
+MAC Address: 08:00:27:0A:72:CE (Oracle VirtualBox virtual NIC)
+Nmap scan report for 192.168.56.101
+Host is up.
+# Nmap done at Thu Jun 25 17:46:53 2026 -- 256 IP addresses (4 hosts up) scanned in 1.90 seconds

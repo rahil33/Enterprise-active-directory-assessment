@@ -1,0 +1,11 @@
+SMB                      192.168.56.20   445    DC01             [*] Windows Server 2022 Build 20348 x64 (name:DC01) (domain:securitylab.local) (signing:True) (SMBv1:None) (Null Auth:True)
+SMB                      192.168.56.20   445    DC01             [+] securitylab.local\jsmith:Password@123 
+SMB                      192.168.56.20   445    DC01             -Username-                    -Last PW Set-       -BadPW- -Description-
+SMB                      192.168.56.20   445    DC01             Administrator                 2026-06-26 00:04:28 0       Built-in account for administering the computer/domain
+SMB                      192.168.56.20   445    DC01             Guest                         <never>             0       Built-in account for guest access to the computer/domain
+SMB                      192.168.56.20   445    DC01             krbtgt                        2026-06-26 00:17:36 0       Key Distribution Center Service Account
+SMB                      192.168.56.20   445    DC01             jsmith                        2026-06-26 00:29:25 0        
+SMB                      192.168.56.20   445    DC01             smiller                       2026-06-26 00:30:15 0        
+SMB                      192.168.56.20   445    DC01             aadmin                        2026-06-26 00:33:11 0        
+SMB                      192.168.56.20   445    DC01             svc_sql                       2026-06-26 00:34:52 0        
+SMB                      192.168.56.20   445    DC01             [*] Enumerated 7 local users: SECURITYLAB
